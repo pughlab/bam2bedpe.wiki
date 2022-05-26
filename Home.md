@@ -24,3 +24,13 @@ bash install_conda_env.sh
 - located in `example_config_samplesheet/`
 - specify paths: 'OUT_DIR', 'SAMPLESHEET_PATH', 'CONDA_ACTIVATE'
 - specify tool parameters: execute on slurm or local, keep temporary directory, number of chunks to process in parallel
+
+### Run module
+
+```{bash}
+## if running locally
+bash run_bam2bedpe.sh /path/to/config_bam2bedpe.yml
+
+## if running on slurm
+sbatch run_bam2bedpe.sh /path/to/config_bam2bedpe.yml
+```
